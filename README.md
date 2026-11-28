@@ -198,3 +198,16 @@ O projeto foi construído em **Python 3** com foco em leveza e zero dependência
 - **`os`:** Utilizada para navegar entre diretórios, ler o `config.txt` e gerenciar caminhos de forma multiplataforma (Windows, Linux e macOS).
 
 ### Biblioteca Externa (`generator.py` — Opcional)
+
+- **`Pillow` (`PIL`):** Utilizada exclusivamente no conversor de imagens para leitura de pixels RGBA, detecção automática da cor de fundo e redimensionamento de alta qualidade (`LANCZOS`).
+
+---
+
+## 🤝 Contribuição
+
+Este é um projeto *open source*! Sinta-se à vontade para fazer um *Fork*, sugerir melhorias, criar novos temas de cores ou abrir um *Pull Request*.
+
+## 📄 Licença
+
+Este projeto está sob a **Licença MIT** — o que significa que você tem total liberdade para usar, copiar, modificar e distribuir este código em projetos pessoais ou comerciais.
+
