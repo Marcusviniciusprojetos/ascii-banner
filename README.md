@@ -1,5 +1,27 @@
 # Terminal Profile Banner 🎨
 
+### 🖥️ Prévia no Terminal
+
+```text
+         ▄▄███████████▄▄
+      ▄███████████████████▄
+    ▄██████▀▀▀▀   ▀▀▀███████▄        Marcus Vinicius
+  ▄████████ ███       ████████▄      ────────────────────────────────────────────────────
+ ██████████▄▄▄▄▄▄     █████████▄     Focus:    Software & Backend Engineering
+▄█████▀▀▀▀▀▀▀▀▀▀      ██▀▀▀█████▄    Stack:    Python, Go, SQL, Cloud & Linux
+█████                 █▀    █████    GitHub:   https://github.com
+█████       ▄▄▄▄▄▄▄▄▄█▀     █████    LinkedIn: https://linkedin.com
+█████     ▄█▀▀▀▀▀▀▀▀▀       █████
+█████    ██                 █████    ● ● ● ● ●
+▀█████▄▄▄██     ▄▄▄▄▄▄▄▄▄▄▄█████▀
+ ▀█████████     ▀▀▀▀▀▀█████████▀
+  ▀████████       ███ ████████▀
+    ▀███████▄▄▄▄ ▄▄▄▄███████▀
+      ▀███████████████████▀
+         ▀▀███████████▀▀
+```
+
+
 > *"Tudo começou com uma vontade pessoal: eu queria personalizar a tela inicial do meu terminal para deixá-lo com a minha cara e com um visual mais profissional, mas percebi que alinhar artes ASCII manualmente e configurar cores dava muito trabalho. Decidi transformar essa solução em uma ferramenta simples, rápida e intuitiva para que qualquer pessoa consiga personalizar o próprio terminal em segundos — sem precisar mexer em código."*
 
 Inspirado em ferramentas clássicas como *Neofetch* e *Fastfetch*, este é um projeto leve, modular e de código aberto em Python que transforma o seu terminal em um **cartão de visitas digital moderno**. Ele permite converter suas próprias imagens (`.jpg`, `.png`, `.webp`, `.bmp`) em arte ASCII de alta definição usando sub-pixels (`▀`, `▄`, `█`) — ou utilizar qualquer arte pronta da internet —, cuidando automaticamente de **colorir, alinhar e centralizar** tudo ao lado das suas informações profissionais, stacks e links.
