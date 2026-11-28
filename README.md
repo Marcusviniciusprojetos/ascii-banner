@@ -3,23 +3,32 @@
 ### 🖥️ Prévia no Terminal
 
 ```text
-         ▄▄███████████▄▄
-      ▄███████████████████▄
-    ▄██████▀▀▀▀   ▀▀▀███████▄        Marcus Vinicius
-  ▄████████ ███       ████████▄      ────────────────────────────────────────────────────
- ██████████▄▄▄▄▄▄     █████████▄     Focus:    Software & Backend Engineering
-▄█████▀▀▀▀▀▀▀▀▀▀      ██▀▀▀█████▄    Stack:    Python, Go, SQL, Cloud & Linux
-█████                 █▀    █████    GitHub:   https://github.com
-█████       ▄▄▄▄▄▄▄▄▄█▀     █████    LinkedIn: https://linkedin.com
-█████     ▄█▀▀▀▀▀▀▀▀▀       █████
-█████    ██                 █████    ● ● ● ● ●
-▀█████▄▄▄██     ▄▄▄▄▄▄▄▄▄▄▄█████▀
- ▀█████████     ▀▀▀▀▀▀█████████▀
-  ▀████████       ███ ████████▀
-    ▀███████▄▄▄▄ ▄▄▄▄███████▀
-      ▀███████████████████▀
-         ▀▀███████████▀▀
+
+              ▄▄██████████████▄▄
+          ▄████████████████████████▄
+       ▄██████████████████████████████▄
+     ▄██████████▀▀          ▀▀██████████▄
+    ███████████ ▄███          ▀███████████
+  ▄████████████  ▀▀▀           ████████████▄
+ ▄█████████████████████        █████████████▄
+ ███████▀▀                     ██   ▀▀███████
+███████▀                       ██     ▀███████        Marcus Vinicius
+███████                       ▄█▀      ███████        ────────────────────────────────────────────────────
+██████           ▄▄▄▄▄▄▄▄▄▄▄▄██▀       ▀██████        Focus:    Software & Backend Engineering
+██████▄       ▄██▀▀▀▀▀▀▀▀▀▀▀▀           ██████        Stack:    Python, Go, SQL, Cloud & Linux
+███████      ▄█▀                       ███████        GitHub:   https://github.com
+███████▄     ██                       ▄███████        LinkedIn: https://linkedin.com
+ ███████▄▄▄▄▄██        ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄███████
+ ▀█████████████        ▀▀▀▀▀▀▀▀█████████████▀         ● ● ● ● ●
+  ▀████████████           ▄█▄  ████████████▀
+    ███████████▄          ███▀▄███████████
+     ▀███████████▄▄        ▄▄███████████▀
+       ▀██████████████████████████████▀
+          ▀████████████████████████▀
+              ▀▀██████████████▀▀
+
 ```
+
 > **Nota sobre a visualização no GitHub:** Ao abrir os arquivos `.txt` diretamente pelo navegador aqui no GitHub, o desenho pode parecer levemente desalinhado devido à fonte padrão da página web. Ao clonar o repositório e executar no seu terminal (que utiliza fonte monoespaçada), a arte será exibida 100% simétrica e alinhada.
 
 
