@@ -1,0 +1,8 @@
+COR_DA_LOGO = vermelho
+ARQUIVO_LOGO = exemplo.txt
+
+NOME = Marcus Vinicius
+FOCUS = Software & Backend Engineering
+STACK = Python, Go, SQL, Cloud & Linux
+GITHUB = https://github.com
+LINKEDIN = https://linkedin.com
