@@ -20,6 +20,7 @@
       ▀███████████████████▀
          ▀▀███████████▀▀
 ```
+> **Nota sobre a visualização no GitHub:** Ao abrir os arquivos `.txt` diretamente pelo navegador aqui no GitHub, o desenho pode parecer levemente desalinhado devido à fonte padrão da página web. Ao clonar o repositório e executar no seu terminal (que utiliza fonte monoespaçada), a arte será exibida 100% simétrica e alinhada.
 
 
 > *"Tudo começou com uma vontade pessoal: eu queria personalizar a tela inicial do meu terminal para deixá-lo com a minha cara e com um visual mais profissional, mas percebi que alinhar artes ASCII manualmente e configurar cores dava muito trabalho. Decidi transformar essa solução em uma ferramenta simples, rápida e intuitiva para que qualquer pessoa consiga personalizar o próprio terminal em segundos — sem precisar mexer em código."*
