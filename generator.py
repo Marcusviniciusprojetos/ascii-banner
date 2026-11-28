@@ -3,7 +3,7 @@ from PIL import Image
 
 SUPPORTED_EXTENSIONS = (".jpg", ".jpeg", ".png", ".webp", ".bmp")
 
-def image_to_ascii(image_path: str, height: int = 16) -> str:
+def image_to_ascii(image_path: str, height: int = 22) -> str:
     img = Image.open(image_path).convert("RGBA")
 
     # 1. Descobre a cor predominante dos 4 cantos (para saber o que é fundo)
@@ -88,7 +88,7 @@ def process_folder() -> None:
         name_without_ext = os.path.splitext(filename)[0]
         output_path = os.path.join(output_dir, f"{name_without_ext}.txt")
 
-        art = image_to_ascii(input_path, height=16)
+        art = image_to_ascii(input_path, height=22)
 
         with open(output_path, "w", encoding="utf-8") as f:
             f.write(art + "\n")
