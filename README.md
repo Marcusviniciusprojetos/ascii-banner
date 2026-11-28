@@ -85,7 +85,7 @@ ascii-banner/
 
 1. **Clone o repositório e entre na pasta:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Marcusviniciusprojetos/ascii-banner.git
    cd ascii-banner
    ```
 
