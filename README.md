@@ -67,6 +67,9 @@ ascii-banner/
   pip install pillow
   ```
 
+> 🛠️ **Dica para Devs (Ajuste de Tamanho e Nitidez):** Por padrão, o conversor gera artes com **22 linhas de altura** (o equivalente a 44 pixels verticais usando sub-pixels), que é o equilíbrio ideal para a maioria das telas. Caso queira uma imagem maior e com ainda mais detalhes (ou mais compacta), abra o arquivo `generator.py` e altere o valor de `height=22` na linha `art = image_to_ascii(input_path, height=22)`.
+
+
 ---
 
 ## 🚀 Como usar
