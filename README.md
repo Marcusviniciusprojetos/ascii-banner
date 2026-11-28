@@ -139,17 +139,17 @@ Digite **qualquer código Hexadecimal** (ex: `COR_DA_LOGO = #FF007F`) ou escolha
 
 | Nome da Cor | Prévia | Código | Nome da Cor | Prévia | Código |
 | :--- | :---: | :--- | :--- | :---: | :--- |
-| `vermelho` | ![](https://shields.io) | `#D62839` | `ciano` | ![](https://shields.io) | `#06B6D4` |
-| `carmesim` | ![](https://shields.io) | `#DC143C` | `azul_claro` | ![](https://shields.io) | `#38BDF8` |
-| `coral` | ![](https://shields.io) | `#FF6B6B` | `azul` | ![](https://shields.io) | `#2563EB` |
-| `laranja` | ![](https://shields.io) | `#EA580C` | `indigo` | ![](https://shields.io) | `#4F46E5` |
-| `dourado` | ![](https://shields.io) | `#F59E0B` | `roxo` | ![](https://shields.io) | `#9333EA` |
-| `amarelo` | ![](https://shields.io) | `#EAB308` | `violeta` | ![](https://shields.io) | `#8B5CF6` |
-| `lima` | ![](https://shields.io) | `#84CC16` | `magenta` | ![](https://shields.io) | `#D946EF` |
-| `verde` | ![](https://shields.io) | `#16A34A` | `rosa` | ![](https://shields.io) | `#EC4899` |
-| `esmeralda` | ![](https://shields.io) | `#10B981` | `branco` | ![](https://shields.io) | `#F8FAFC` |
-| `menta` | ![](https://shields.io) | `#34D399` | `cinza` | ![](https://shields.io) | `#94A3B8` |
-| `turquesa` | ![](https://shields.io) | `#14B8A6` | `preto` | ![](https://shields.io) | `#1E293B` |
+| `vermelho` | ![](https://img.shields.io/badge/-%20-D62839?style=flat-square) | `#D62839` | `ciano` | ![](https://img.shields.io/badge/-%20-06B6D4?style=flat-square) | `#06B6D4` |
+| `carmesim` | ![](https://img.shields.io/badge/-%20-DC143C?style=flat-square) | `#DC143C` | `azul_claro` | ![](https://img.shields.io/badge/-%20-38BDF8?style=flat-square) | `#38BDF8` |
+| `coral` | ![](https://img.shields.io/badge/-%20-FF6B6B?style=flat-square) | `#FF6B6B` | `azul` | ![](https://img.shields.io/badge/-%20-2563EB?style=flat-square) | `#2563EB` |
+| `laranja` | ![](https://img.shields.io/badge/-%20-EA580C?style=flat-square) | `#EA580C` | `indigo` | ![](https://img.shields.io/badge/-%20-4F46E5?style=flat-square) | `#4F46E5` |
+| `dourado` | ![](https://img.shields.io/badge/-%20-F59E0B?style=flat-square) | `#F59E0B` | `roxo` | ![](https://img.shields.io/badge/-%20-9333EA?style=flat-square) | `#9333EA` |
+| `amarelo` | ![](https://img.shields.io/badge/-%20-EAB308?style=flat-square) | `#EAB308` | `violeta` | ![](https://img.shields.io/badge/-%20-8B5CF6?style=flat-square) | `#8B5CF6` |
+| `lima` | ![](https://img.shields.io/badge/-%20-84CC16?style=flat-square) | `#84CC16` | `magenta` | ![](https://img.shields.io/badge/-%20-D946EF?style=flat-square) | `#D946EF` |
+| `verde` | ![](https://img.shields.io/badge/-%20-16A34A?style=flat-square) | `#16A34A` | `rosa` | ![](https://img.shields.io/badge/-%20-EC4899?style=flat-square) | `#EC4899` |
+| `esmeralda` | ![](https://img.shields.io/badge/-%20-10B981?style=flat-square) | `#10B981` | `branco` | ![](https://img.shields.io/badge/-%20-F8FAFC?style=flat-square) | `#F8FAFC` |
+| `menta` | ![](https://img.shields.io/badge/-%20-34D399?style=flat-square) | `#34D399` | `cinza` | ![](https://img.shields.io/badge/-%20-94A3B8?style=flat-square) | `#94A3B8` |
+| `turquesa` | ![](https://img.shields.io/badge/-%20-14B8A6?style=flat-square) | `#14B8A6` | `preto` | ![](https://img.shields.io/badge/-%20-1E293B?style=flat-square) | `#1E293B` |
 
 ### 3. Monte seu Cartão Profissional
 Preencha os campos do **`config.txt`** com as suas informações para deixar o terminal com cara de portfólio profissional (ótimo para gravações de tela, lives e apresentações):
